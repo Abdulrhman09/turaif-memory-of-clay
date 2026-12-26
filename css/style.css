@@ -38,8 +38,8 @@ button{font-family:inherit;cursor:pointer}
 @keyframes title{0%{opacity:0;transform:translateY(8px)}15%,75%{opacity:1;transform:none}100%{opacity:0}}
 .prompt{position:absolute;top:36%;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--ink);color:var(--glow);padding:4px 14px;border-radius:8px;font-size:clamp(11px,1.5cqw,16px);font-weight:600;pointer-events:none}
 kbd{font:700 .85em var(--ui);border:1.5px solid currentColor;border-radius:4px;padding:0 6px;margin-inline-start:6px}
-.toast{position:absolute;top:12%;left:50%;transform:translateX(-50%);width:max-content;max-width:84%;background:var(--ink);color:#fff3dc;padding:6px 16px;border-radius:8px;font-size:clamp(11px,1.6cqw,17px);text-align:center;pointer-events:none}
-.dlg{position:absolute;inset-inline:4%;top:12%;background:var(--ink);border:2px solid var(--gold);border-radius:10px;padding:clamp(8px,1.4cqw,16px) clamp(14px,2.2cqw,26px);color:#fff3dc;cursor:pointer;display:grid;gap:2px}
+.toast{position:absolute;top:max(12%,44px);left:50%;transform:translateX(-50%);width:max-content;max-width:84%;background:var(--ink);color:#fff3dc;padding:6px 16px;border-radius:8px;font-size:clamp(11px,1.6cqw,17px);text-align:center;pointer-events:none}
+.dlg{position:absolute;inset-inline:4%;top:max(12%,44px);background:var(--ink);border:2px solid var(--gold);border-radius:10px;padding:clamp(8px,1.4cqw,16px) clamp(14px,2.2cqw,26px);color:#fff3dc;cursor:pointer;display:grid;gap:2px}
 .who{color:var(--gold);font-size:clamp(12px,1.6cqw,18px)}
 .txt{margin:0;font-family:var(--read);font-size:clamp(15px,2.3cqw,26px);line-height:1.75}
 .next{font-size:clamp(10px,1.2cqw,13px);color:#c9b79c}
