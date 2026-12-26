@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>الطريف: ذاكرة الطين | Turaif: Memory of Clay</title>
+<meta name="description" content="مقطع قابل للعب من لعبة «الطريف: ذاكرة الطين»، لعبة ثنائية الأبعاد في حي الطريف التاريخي بالدرعية. A playable browser chapter of a 2D game set in historic Diriyah.">
+<meta name="theme-color" content="#2a1c18">
+<meta property="og:title" content="الطريف: ذاكرة الطين | Turaif: Memory of Clay">
+<meta property="og:description" content="العب المقطع الأول من المتصفح. Play the first chapter in your browser.">
+<meta property="og:image" content="media/keyart.png">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/NotoKufiArabic-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+  <div id="game" class="stage" tabindex="-1">
+    <canvas width="640" height="360" role="img" data-a="CANVAS"></canvas>
+    <div class="hud" hidden><div class="hp"></div><div class="stat"><span class="dates"></span><span class="mems"></span></div></div>
+    <div class="boss" hidden><span data-t="BOSS"></span><div><i></i></div></div>
+    <div class="title" hidden></div>
+    <div class="prompt" hidden></div>
+    <div class="toast" role="status" hidden></div>
+    <div class="dlg" aria-live="polite" hidden><b class="who"></b><p class="txt"></p><span class="next" data-t="NEXT"></span></div>
+    <div class="touch">
+      <div class="pad" dir="ltr"><button type="button" data-k="l" data-a="A_LEFT">◀</button><button type="button" data-k="r" data-a="A_RIGHT">▶</button></div>
+      <div class="pad" dir="ltr"><button type="button" data-k="i" data-a="A_USE">E</button><button type="button" data-k="d" data-a="A_DASH">⇢</button><button type="button" data-k="a" data-a="A_HIT">⚔</button><button type="button" data-k="j" data-a="A_JUMP" class="big">⤒</button></div>
+    </div>
+    <div class="card" hidden></div>
+    <div class="fade" hidden></div>
+    <button type="button" class="skip" data-do="skip" data-t="SKIP" hidden></button>
+    <div class="mem" hidden></div>
+    <div class="end" hidden></div>
+    <div class="pause" hidden><div class="paper"><h2 data-t="PAUSED"></h2><div class="row"><button type="button" class="btn" data-do="resume" data-t="RESUME"></button><button type="button" class="btn ghost" data-do="restart" data-t="RESTART"></button></div></div></div>
+    <div class="menu">
+      <img src="media/keyart.png" alt="">
+      <div class="menu-in"><p data-t="TAG"></p><button type="button" class="btn start" data-do="start" data-t="START"></button></div>
+    </div>
+    <div class="tools">
+      <button type="button" data-do="pause" data-a="A_PAUSE"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
+      <button type="button" data-do="sound" data-a="A_SOUND"><svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="wave" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/><path class="cut" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>
+      <button type="button" data-do="full" data-a="A_FULL"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+    </div>
+  </div>
+  <div class="under"><p class="keys" data-t="KEYS"></p><button type="button" class="lang" data-do="lang" data-t="A_LANG"></button></div>
+</main>
+<script src="js/strings.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
